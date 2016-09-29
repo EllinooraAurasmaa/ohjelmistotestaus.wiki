@@ -12,6 +12,6 @@ Sanna Räisänen
 
 http://192.168.22.123/
 
-http://192.168.22.123/testlink-1.9.14/login.php
+[testlink](http://192.168.22.123/testlink-1.9.14/login.php)
 
 testaus-12.vm
