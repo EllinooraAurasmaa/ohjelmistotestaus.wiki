@@ -1,0 +1,1 @@
+[tehtävänanto](https://github.com/JAMK-IT/IIO123000-testing-course/blob/master/GT5/GT5_Testiymp%C3%A4rist%C3%B6jen_teknologiat)
