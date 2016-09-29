@@ -1,0 +1,1 @@
+[Tehtävänanto](https://github.com/JAMK-IT/IIO123000-testing-course/blob/master/GT8/GT8_Esitelm%C3%A4.md)
