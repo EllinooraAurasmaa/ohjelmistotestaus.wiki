@@ -1,0 +1,1 @@
+[tehtävänanto](https://github.com/JAMK-IT/IIO123000-testing-course/blob/master/GT12/GT12_Exploratiivinen_testaus.md)
