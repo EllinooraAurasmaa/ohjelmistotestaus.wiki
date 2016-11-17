@@ -1,7 +1,9 @@
 [Tehtävänanto](https://github.com/JAMK-IT/IIO123000-testing-course/blob/master/GT4/GT4_Robot_Framework.md)
 
 # 5 testausta
-Resurssikansio
+
+Resurssikansio luotu resource.robot
+
 ## testi 1
 Testaamme hakea wikipediasta badger
 
@@ -9,6 +11,6 @@ Testaamme hakea wikipediasta badger
 Sama kuin yksi, mutta avataan keywordeillä ja muuttujilla
 
 ## testi 3
-log in testaus väärillä tunnuksilla
+log in testaus väärillä tunnuksilla, käyttäen keywordejä ja muuttujia
 
 ## testi 4
