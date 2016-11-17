@@ -14,3 +14,7 @@ Sama kuin yksi, mutta avataan keywordeillä ja muuttujilla
 log in testaus väärillä tunnuksilla, käyttäen keywordejä ja muuttujia
 
 ## testi 4
+Painamme dropbox nappia
+
+## testi 5
+etsimme my little pony ja tarkistamme sivun. Menemme pääsivulle ja tarkistamme vaihtaneemme sivua.
